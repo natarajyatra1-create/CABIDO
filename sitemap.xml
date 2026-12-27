@@ -7,12 +7,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cabidotaxi.com/girnar-junagadh-taxi</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://cabidotaxi.com/somnath-taxi</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -55,19 +49,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cabidotaxi.com/bhavnagar-palitana-taxi</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://cabidotaxi.com/kutch-rann-taxi</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cabidotaxi.com/ahmedabad-gandhinagar-taxi</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -86,12 +68,6 @@
   </url>
   <url>
     <loc>https://cabidotaxi.com/saputara-taxi</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cabidotaxi.com/pavagadh-vadodara-taxi</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
