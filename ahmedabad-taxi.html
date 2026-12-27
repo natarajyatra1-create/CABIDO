@@ -5,56 +5,333 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ahmedabad Taxi Service | Cab Booking in Ahmedabad - Cabido</title>
     <meta name="description" content="Book a taxi in Ahmedabad: Ahmedabad Airport to Junagadh and Ahmedabad to Somnath cab, one-way and round trip. Call or WhatsApp Cabido on 90235 56476.">
+    <meta name="keywords" content="taxi service Junagadh, cab booking Junagadh, Gujarat tour packages, Junagadh to Somnath taxi, Junagadh to Dwarka taxi, Sasan Gir safari cab, Girnar darshan taxi, Bhavnath taxi, Rajkot airport taxi, Gujarat outstation cab, one way taxi Gujarat, Tempo Traveller on rent Junagadh, Statue of Unity tour from Junagadh, Kutch Rann tour, Gujarat temple tour packages, Somnath Dwarka tour, Gujarat car rental with driver">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-    <link rel="canonical" href="https://cabidotaxi.com/ahmedabad-taxi">
+    <meta name="author" content="Cabido Taxi &amp; Tourism">
     <meta name="geo.region" content="IN-GJ">
+    <meta name="geo.placename" content="Junagadh, Gujarat">
+    <link rel="canonical" href="https://cabidotaxi.com/ahmedabad-taxi">
     <meta name="theme-color" content="#2f3d57">
+    <!-- Open Graph / WhatsApp / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Cabido Taxi &amp; Tourism">
     <meta property="og:locale" content="en_IN">
     <meta property="og:title" content="Ahmedabad Taxi Service | Cab Booking in Ahmedabad - Cabido">
     <meta property="og:description" content="Book a taxi in Ahmedabad: Ahmedabad Airport to Junagadh and Ahmedabad to Somnath cab, one-way and round trip. Call or WhatsApp Cabido on 90235 56476.">
     <meta property="og:url" content="https://cabidotaxi.com/ahmedabad-taxi">
+    <!-- Add a 1200x630 photo at https://cabidotaxi.com/og-image.jpg, then uncomment the next two lines -->
+    <!-- <meta property="og:image" content="https://cabidotaxi.com/og-image.jpg"> -->
+    <!-- <meta name="twitter:image" content="https://cabidotaxi.com/og-image.jpg"> -->
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ahmedabad Taxi Service | Cab Booking in Ahmedabad - Cabido">
+    <meta name="twitter:description" content="Book a taxi in Ahmedabad: Ahmedabad Airport to Junagadh and Ahmedabad to Somnath cab, one-way and round trip. Call or WhatsApp Cabido on 90235 56476.">
+    <!-- Structured data (JSON-LD) -->
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,700;0,800;1,800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
     <script>
-        tailwind.config = { theme: { extend: {
-            fontFamily: { sans: ['Inter','sans-serif'], display: ['Plus Jakarta Sans','sans-serif'] },
-            colors: { brand: { navy:'#2f3d57', navyDark:'#1e2738', orange:'#FF7A00', orangeHover:'#e56d00', light:'#F8FAFC' } } } } }
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#2f3d57',
+                            navyDark: '#1e2738',
+                            orange: '#FF7A00',
+                            orangeHover: '#e56d00',
+                            light: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
     </script>
+    <style>
+        /* Custom subtle scrollbar and logo styling */
+        .logo-skew {
+            transform: skewX(-10deg);
+        }
+        .hero-bg {
+            background: #2f3d57;
+        }
+        /* City suggestion dropdown */
+        .place-list {
+            position: absolute; left: 0; right: 0; top: calc(100% + 4px);
+            background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;
+            box-shadow: 0 12px 30px rgba(0,0,0,.15); max-height: 260px; overflow-y: auto; z-index: 600;
+        }
+        .place-item {
+            display: flex; align-items: flex-start; gap: 10px; padding: 10px 14px;
+            cursor: pointer; border-bottom: 1px solid #f1f5f9; text-align: left;
+        }
+        .place-item:last-child { border-bottom: 0; }
+        .place-item:hover, .place-item.active { background: #fff7ed; }
+        .place-item .pin { color: #FF7A00; font-size: 14px; line-height: 20px; }
+        .place-item .pname { font-size: 14px; font-weight: 600; color: #2f3d57; line-height: 20px; }
+        .place-item .psub { font-size: 11px; color: #64748b; }
+    </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["TaxiService", "TravelAgency"], "@id": "https://cabidotaxi.com/#business", "name": "Cabido Taxi & Tourism", "url": "https://cabidotaxi.com/", "telephone": "+91-9023556476", "email": "cabidotaxi@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Dattatreya, Bhavnath", "addressLocality": "Junagadh", "addressRegion": "Gujarat", "postalCode": "362001", "addressCountry": "IN"}, "areaServed": {"@type": "Place", "name": "Ahmedabad, Gujarat"}}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cabidotaxi.com/"}, {"@type": "ListItem", "position": 2, "name": "Ahmedabad Taxi", "item": "https://cabidotaxi.com/ahmedabad-taxi"}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you provide Ahmedabad Airport pickup for Junagadh?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Share your flight number and arrival time."}}, {"@type": "Question", "name": "Is one-way Ahmedabad to Junagadh available?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, ask us for the current one-way quote."}}, {"@type": "Question", "name": "How long does Ahmedabad to Junagadh take?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly 6 hours, depending on traffic and stops."}}]}</script>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-orange selection:text-white font-sans">
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <a href="/" class="flex flex-col leading-none" aria-label="Cabido Taxi & Tourism home"><img src="cabido-logo.png" alt="Cabido Taxi &amp; Tourism" style="height:60px;width:auto"></a>
-            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
-                <a href="/" class="hover:text-brand-orange">Home</a>
-                <a href="/#destinations" class="hover:text-brand-orange">Destinations</a>
-                <a href="/#services" class="hover:text-brand-orange">Services</a>
-                <a href="/#contact" class="hover:text-brand-orange">Contact</a>
-            </nav>
-            <div class="flex items-center gap-2">
-                <a href="tel:+919023556476" class="bg-green-600 hover:bg-green-700 text-white font-semibold text-sm px-3.5 py-2.5 rounded-xl">Call</a>
-                <a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%2C%20I%20want%20a%20taxi%20for%20Ahmedabad." target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:brightness-95 text-white font-semibold text-sm px-3.5 py-2.5 rounded-xl">WhatsApp</a>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-orange selection:text-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-brand-navyDark text-white text-xs sm:text-sm py-2 px-4 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-orange"></i>
+                    <span>Bhavnath Taleti, Junagadh, Gujarat</span>
+                </span>
+                <span class="hidden md:flex items-center gap-1.5">
+                    <i data-lucide="clock" class="w-3.5 h-3.5 text-brand-orange"></i>
+                    <span>24/7 Cab & Tour Booking Available</span>
+                </span>
             </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+919023556476" class="flex items-center gap-1.5 hover:text-brand-orange transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-orange"></i>
+                    <span class="font-semibold">+91 90235 56476</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo Recreation matching uploaded image -->
+                <a href="/" class="flex flex-col items-start group focus:outline-none"><img src="cabido-logo.png" alt="Cabido Taxi &amp; Tourism" style="height:60px;width:auto"></a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8 font-medium text-sm text-slate-700">
+                    <a href="/" class="hover:text-brand-orange transition">Home</a>
+                    <a href="#packages" class="hover:text-brand-orange transition">Tour Packages</a>
+                    <a href="#services" class="hover:text-brand-orange transition">Services</a>
+                    <a href="#fleet" class="hover:text-brand-orange transition">Our Fleet</a>
+                    <a href="#contact" class="hover:text-brand-orange transition">Contact</a>
+                </nav>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="tel:+919023556476" class="flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white font-semibold text-sm px-3.5 sm:px-4 py-2.5 rounded-xl shadow-md transition active:scale-95" aria-label="Call 90235 56476">
+                        <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">Call Now</span>
+                    </a>
+                    <a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%20%26%20Tourism%2C%20I%20want%20to%20book%20a%20cab" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-[#25D366] hover:brightness-95 text-white font-semibold text-sm px-3.5 sm:px-4 py-2.5 rounded-xl shadow-md transition active:scale-95" aria-label="WhatsApp us">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">WhatsApp</span>
+                    </a>
+                    <button onclick="openBookingModal('General Inquiry')" class="bg-brand-orange hover:bg-brand-orangeHover text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md shadow-brand-orange/20 transition transform active:scale-95 flex items-center gap-2">
+                        <span>Book Now</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                    <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl text-brand-navy hover:bg-slate-100 focus:outline-none" aria-label="Open Menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="tel:+919023556476" class="flex items-center justify-center gap-2 bg-green-600 text-white font-semibold px-3 py-3 rounded-xl"><i data-lucide="phone-call" class="w-4 h-4"></i> Call 90235 56476</a>
+            <a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%20%26%20Tourism%2C%20I%20want%20to%20book%20a%20cab" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-[#25D366] text-white font-semibold px-3 py-3 rounded-xl"><i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp 90235 56476</a>
+            <a href="/" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-orange">Home</a>
+            <a href="#packages" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-orange">Tour Packages</a>
+            <a href="#services" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-orange">Services</a>
+            <a href="#fleet" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-orange">Our Fleet</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-orange">Contact</a>
         </div>
     </header>
 
-    <main>
-    <section class="bg-brand-navy text-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        <nav class="text-xs text-slate-300 mb-4" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <span>Ahmedabad Taxi</span></nav>
-        <h1 class="font-display font-extrabold text-3xl sm:text-5xl leading-tight">Ahmedabad Taxi Service &amp; Cab Booking</h1>
-        <p class="mt-4 text-slate-200 max-w-3xl leading-relaxed">Ahmedabad is Gujarat's largest city and a main airport and rail hub. Book an Ahmedabad to Junagadh, Somnath or Dwarka taxi, an airport pickup, or city sightseeing.</p>
-        <p class="mt-4 text-sm">About 310 to 330 km from Junagadh by road (approx.)</p>
-        <div class="mt-7 flex flex-wrap gap-3"><a href="tel:+919023556476" class="bg-green-600 text-white font-bold px-6 py-3.5 rounded-xl">Call Now: 90235 56476</a><a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%2C%20I%20want%20a%20taxi%20for%20Ahmedabad." target="_blank" rel="noopener noreferrer" class="bg-[#25D366] text-white font-bold px-6 py-3.5 rounded-xl">WhatsApp Us</a></div>
-    </div></section>
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white pt-12 pb-20 lg:pt-20 lg:pb-28 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-orange-300">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-brand-orange"></i>
+                        <span>Trusted Travel Partner at Bhavnath Taleti, Junagadh</span>
+                    </div>
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-tight tracking-tight">Ahmedabad Taxi Service &amp; Cab Booking</h1>
+                    <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">Ahmedabad is Gujarat's largest city and a main airport and rail hub. Book an Ahmedabad to Junagadh, Somnath or Dwarka taxi, an airport pickup, or city sightseeing.<br><span class="text-sm">About 310 to 330 km from Junagadh by road (approx.)</span></p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#packages" class="bg-white text-brand-navy hover:bg-slate-100 font-bold px-6 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2">
+                            <span>Explore Packages</span>
+                            <i data-lucide="compass" class="w-5 h-5 text-brand-orange"></i>
+                        </a>
+                        <a href="tel:+919023556476" class="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2">
+                            <i data-lucide="phone-call" class="w-5 h-5"></i>
+                            <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%20%26%20Tourism%2C%20I%20want%20to%20book%20a%20cab" target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:brightness-95 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>WhatsApp Us</span>
+                        </a>
+                        <a href="https://share.google/4N8Kb92d7bAasBSVb" target="_blank" rel="noopener noreferrer" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl transition flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-brand-orange"></i>
+                            <span>Find Us on Google</span>
+                        </a>
+                    </div>
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display font-extrabold text-2xl sm:text-3xl text-brand-orange">100%</p>
+                            <p class="text-xs sm:text-sm text-slate-300">On-Time Pickup</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-2xl sm:text-3xl text-brand-orange">24/7</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Customer Support</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-2xl sm:text-3xl text-brand-orange">AC</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Sanitized Fleet</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Quick-Booking Widget -->
+                <div class="lg:col-span-5">
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-4">Book Online Cab</h2>
+                    <div class="bg-white text-slate-800 rounded-2xl shadow-2xl p-6 sm:p-8 border border-slate-100">
+                        <form id="heroBookingForm" class="space-y-5">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500" for="heroPickup">From</label>
+                                <div class="relative">
+                                    <input type="text" id="heroPickup" required placeholder="" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base sm:text-lg font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 placeholder:text-base transition">
+                                </div>
+                            </div>
+
+                            <div class="relative">
+                                <button type="button" id="heroSwap" class="absolute right-0 -top-7 z-10 w-9 h-9 rounded-full bg-brand-navy text-white flex items-center justify-center shadow-md hover:bg-brand-orange transition" aria-label="Swap pickup and drop">
+                                    <i data-lucide="arrow-up-down" class="w-4 h-4"></i>
+                                </button>
+                                <label class="block text-xs font-medium text-slate-500" for="heroDrop">To</label>
+                                <div class="relative">
+                                    <input value="Ahmedabad" type="text" id="heroDrop" required placeholder="" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base sm:text-lg font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 placeholder:text-base transition">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-medium text-slate-500" for="heroDate">Pickup Date</label>
+                                    <input type="date" id="heroDate" required class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-medium text-slate-500" for="heroTime">Pickup Time</label>
+                                    <input type="time" id="heroTime" value="10:00" required class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500" for="heroVehicle">Vehicle Type</label>
+                                <select id="heroVehicle" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                                    <optgroup label="Hatchback (4+1 Seater)">
+                                        <option value="Maruti Wagon R">Maruti Wagon R</option>
+                                        <option value="Maruti Celerio">Maruti Celerio</option>
+                                        <option value="Maruti Swift">Maruti Swift</option>
+                                        <option value="Maruti Alto">Maruti Alto</option>
+                                        <option value="Hyundai i10 / Grand i10">Hyundai i10 / Grand i10</option>
+                                        <option value="Tata Tiago">Tata Tiago</option>
+                                    </optgroup>
+                                    <optgroup label="Sedan (4+1 Seater)">
+                                        <option value="Maruti Swift Dzire">Maruti Swift Dzire</option>
+                                        <option value="Toyota Etios">Toyota Etios</option>
+                                        <option value="Hyundai Aura">Hyundai Aura</option>
+                                        <option value="Honda Amaze">Honda Amaze</option>
+                                        <option value="Tata Tigor">Tata Tigor</option>
+                                        <option value="Maruti Ciaz">Maruti Ciaz</option>
+                                    </optgroup>
+                                    <optgroup label="Premium Sedan (4+1 Seater)">
+                                        <option value="Honda City">Honda City</option>
+                                        <option value="Hyundai Verna">Hyundai Verna</option>
+                                        <option value="Skoda Slavia / VW Virtus">Skoda Slavia / VW Virtus</option>
+                                    </optgroup>
+                                    <optgroup label="SUV / MUV (6-7 Seater)">
+                                        <option value="Maruti Ertiga">Maruti Ertiga</option>
+                                        <option value="Toyota Rumion">Toyota Rumion</option>
+                                        <option value="Toyota Innova">Toyota Innova</option>
+                                        <option value="Toyota Innova Crysta">Toyota Innova Crysta</option>
+                                        <option value="Kia Carens">Kia Carens</option>
+                                        <option value="Mahindra Marazzo">Mahindra Marazzo</option>
+                                        <option value="Mahindra Bolero">Mahindra Bolero</option>
+                                        <option value="Mahindra Scorpio">Mahindra Scorpio</option>
+                                        <option value="Mahindra XUV700">Mahindra XUV700</option>
+                                        <option value="Mahindra Xylo">Mahindra Xylo</option>
+                                        <option value="Renault Triber / Maruti Eeco (Van)">Renault Triber / Maruti Eeco (Van)</option>
+                                    </optgroup>
+                                    <optgroup label="Luxury SUV">
+                                        <option value="Toyota Fortuner">Toyota Fortuner</option>
+                                        <option value="Toyota Innova Hycross">Toyota Innova Hycross</option>
+                                        <option value="Ford Endeavour / MG Gloster">Ford Endeavour / MG Gloster</option>
+                                    </optgroup>
+                                    <optgroup label="Tempo Traveller / Van">
+                                        <option value="Tempo Traveller (9 Seater)">Tempo Traveller (9 Seater)</option>
+                                        <option value="Tempo Traveller (12 Seater)">Tempo Traveller (12 Seater)</option>
+                                        <option value="Tempo Traveller (14 Seater)">Tempo Traveller (14 Seater)</option>
+                                        <option value="Tempo Traveller (17 Seater)">Tempo Traveller (17 Seater)</option>
+                                        <option value="Tempo Traveller (Luxury Pushback)">Tempo Traveller (Luxury Pushback)</option>
+                                        <option value="Maxi Cab (9-10 Seater)">Maxi Cab (9-10 Seater)</option>
+                                    </optgroup>
+                                    <optgroup label="Bus (Group)">
+                                        <option value="Mini Bus (20-26 Seater)">Mini Bus (20-26 Seater)</option>
+                                        <option value="Luxury Coach Bus (27-35 Seater)">Luxury Coach Bus (27-35 Seater)</option>
+                                        <option value="Luxury Coach Bus (45-56 Seater)">Luxury Coach Bus (45-56 Seater)</option>
+                                        <option value="Sleeper / AC Bus">Sleeper / AC Bus</option>
+                                    </optgroup>
+                        </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500" for="heroPhone">Your Mobile Number</label>
+                                <input type="tel" id="heroPhone" required placeholder="+91 98XXX XXXXX" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                            </div>
+
+                            <button type="submit" class="block w-full sm:w-3/4 mx-auto bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold tracking-wide uppercase py-3.5 px-6 rounded-full shadow-lg shadow-brand-orange/30 transition text-sm sm:text-base">
+                                Search Cabs
+                            </button>
+
+                            <div class="grid grid-cols-2 gap-3">
+                                <a href="tel:+919023556476" class="border-2 border-green-600 text-green-700 hover:bg-green-600 hover:text-white font-bold py-2.5 px-3 rounded-xl transition flex items-center justify-center gap-2 text-sm">
+                                    <i data-lucide="phone-call" class="w-4 h-4"></i><span>Call Direct</span>
+                                </a>
+                                <a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%20%26%20Tourism%2C%20I%20want%20to%20book%20a%20cab" target="_blank" rel="noopener noreferrer" class="border-2 border-[#25D366] text-green-700 hover:bg-[#25D366] hover:text-white font-bold py-2.5 px-3 rounded-xl transition flex items-center justify-center gap-2 text-sm">
+                                    <i data-lucide="message-circle" class="w-4 h-4"></i><span>WhatsApp</span>
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Proudly Serving All Over Gujarat -->
+                    <div class="mt-5 rounded-2xl bg-gradient-to-r from-orange-500 to-brand-orange text-slate-900 shadow-xl overflow-hidden">
+                        <div class="flex items-center justify-between gap-4 px-6 py-5">
+                            <p class="font-display font-extrabold uppercase text-lg sm:text-xl leading-tight">Proudly Serving<br>All Over Gujarat</p>
+                            <svg class="w-28 h-24 sm:w-32 sm:h-28 shrink-0 text-brand-navyDark" viewBox="0 0 100 80" fill="currentColor" stroke="currentColor" stroke-width="0.6" stroke-linejoin="round" role="img" aria-label="Gujarat map"><path d="M8.5 17.8L3.1 15.0L2.3 10.0L6.9 6.7L15.4 7.5L24.6 8.3L33.9 7.5L44.7 5.8L47.7 2.2L53.9 0.5L61.6 1.7L69.3 3.3L74.7 5.8L78.5 9.2L77.0 14.2L83.2 11.7L87.8 14.2L92.4 17.5L95.5 23.3L97.0 29.2L97.8 34.2L93.9 40.0L90.9 43.3L87.8 48.3L91.6 53.3L92.4 59.2L88.5 65.0L87.8 70.8L82.4 74.2L76.2 76.7L73.9 72.5L73.2 64.2L71.6 60.0L70.8 54.2L72.4 49.2L70.1 44.2L68.5 40.0L65.5 40.8L63.9 45.8L64.7 50.8L65.5 56.7L61.6 60.8L55.4 62.5L52.4 65.0L46.2 67.2L39.3 65.0L35.4 64.2L30.8 60.0L26.2 54.2L23.1 49.2L18.5 45.0L14.6 40.8L16.9 38.3L24.6 37.5L31.6 38.3L33.9 34.2L37.7 30.0L35.4 29.2L31.6 30.0L26.2 31.7L20.0 31.7L13.9 27.5L10.0 22.5Z"/></svg>
+                        </div>
+                    </div>
+                    <a href="tel:+919023556476" class="mt-4 flex items-center justify-end gap-2 text-white font-semibold text-sm sm:text-base hover:text-brand-orange transition">
+                        <i data-lucide="phone" class="w-4 h-4 text-brand-orange"></i>
+                        <span>90235 56476 &middot; 24/7</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="py-14"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h2 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy">Popular Taxi Routes for Ahmedabad</h2>
         <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-slate-700"><li class="bg-white border border-slate-200 rounded-xl p-4">Ahmedabad Airport to Junagadh taxi</li><li class="bg-white border border-slate-200 rounded-xl p-4">Ahmedabad to Somnath taxi</li><li class="bg-white border border-slate-200 rounded-xl p-4">Ahmedabad to Dwarka taxi</li><li class="bg-white border border-slate-200 rounded-xl p-4">Ahmedabad to Sasan Gir taxi</li></ul></div></section>
     <section class="py-14 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h2 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy">Places to Visit: Ahmedabad</h2><div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"><div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5"><h3 class="font-display font-bold text-brand-navy text-lg mb-1.5">Sabarmati Ashram</h3><p class="text-sm text-slate-600 leading-relaxed">Mahatma Gandhi's ashram on the river.</p></div><div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5"><h3 class="font-display font-bold text-brand-navy text-lg mb-1.5">Adalaj Stepwell</h3><p class="text-sm text-slate-600 leading-relaxed">A finely carved stepwell near the city.</p></div><div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5"><h3 class="font-display font-bold text-brand-navy text-lg mb-1.5">Kankaria Lake</h3><p class="text-sm text-slate-600 leading-relaxed">A popular lakefront for families.</p></div><div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5"><h3 class="font-display font-bold text-brand-navy text-lg mb-1.5">Sabarmati Riverfront</h3><p class="text-sm text-slate-600 leading-relaxed">A long promenade through the city.</p></div><div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5"><h3 class="font-display font-bold text-brand-navy text-lg mb-1.5">Akshardham, Gandhinagar</h3><p class="text-sm text-slate-600 leading-relaxed">A grand temple complex in the capital.</p></div></div></div></section>
@@ -62,32 +339,1098 @@
         <ol class="mt-5 list-decimal pl-5 space-y-2 text-slate-700"><li>Airport or station pickup.</li><li>Sabarmati Ashram and Adalaj Stepwell.</li><li>Drive on to your Saurashtra destination.</li></ol>
         <p class="mt-5 text-slate-700"><strong>Best time:</strong> November to February is the most comfortable.</p>
         <p class="mt-3 text-slate-700"><strong>Vehicles:</strong> Hatchback, Sedan, Ertiga, Rumion, Innova Crysta, Tempo Traveller and Bus, subject to availability.</p></div></section>
-    <section class="py-14 bg-white"><div class="max-w-3xl mx-auto px-4"><h2 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy mb-6">Ahmedabad Taxi: Common Questions</h2><div class="space-y-3"><details class="bg-white rounded-xl border border-slate-200 p-4"><summary class="cursor-pointer font-semibold text-brand-navy">Do you provide Ahmedabad Airport pickup for Junagadh?</summary><p class="text-sm text-slate-600 mt-3 leading-relaxed">Yes. Share your flight number and arrival time.</p></details><details class="bg-white rounded-xl border border-slate-200 p-4"><summary class="cursor-pointer font-semibold text-brand-navy">Is one-way Ahmedabad to Junagadh available?</summary><p class="text-sm text-slate-600 mt-3 leading-relaxed">Yes, ask us for the current one-way quote.</p></details><details class="bg-white rounded-xl border border-slate-200 p-4"><summary class="cursor-pointer font-semibold text-brand-navy">How long does Ahmedabad to Junagadh take?</summary><p class="text-sm text-slate-600 mt-3 leading-relaxed">Roughly 6 hours, depending on traffic and stops.</p></details></div></div></section>
-    <section class="py-14 bg-brand-navyDark text-white text-center"><div class="max-w-3xl mx-auto px-4"><h2 class="font-display font-extrabold text-2xl sm:text-3xl">Book Your Ahmedabad Taxi</h2><p class="mt-3 text-slate-300">Send your date, pickup place and number of passengers.</p><div class="flex justify-center"><div class="mt-7 flex flex-wrap gap-3"><a href="tel:+919023556476" class="bg-green-600 text-white font-bold px-6 py-3.5 rounded-xl">Call Now: 90235 56476</a><a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%2C%20I%20want%20a%20taxi%20for%20Ahmedabad." target="_blank" rel="noopener noreferrer" class="bg-[#25D366] text-white font-bold px-6 py-3.5 rounded-xl">WhatsApp Us</a></div></div></div></section>
-    <section class="py-12"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><h2 class="font-display font-bold text-xl text-brand-navy mb-4">More Gujarat Destinations</h2><div class="flex flex-wrap gap-2"><a href="/junagadh-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Junagadh taxi</a><a href="/bhavnath-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Bhavnath taxi</a><a href="/sasan-gir-safari-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Sasan Gir taxi</a><a href="/somnath-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Somnath taxi</a><a href="/porbandar-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Porbandar taxi</a><a href="/dwarka-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Dwarka taxi</a><a href="/jamnagar-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Jamnagar taxi</a><a href="/amreli-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Amreli taxi</a><a href="/palitana-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Palitana taxi</a><a href="/bhavnagar-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Bhavnagar taxi</a><a href="/botad-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Botad taxi</a><a href="/sarangpur-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Sarangpur taxi</a><a href="/rajkot-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Rajkot taxi</a><a href="/vadodara-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Vadodara taxi</a><a href="/mehsana-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Mehsana taxi</a><a href="/surat-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Surat taxi</a><a href="/diu-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Diu taxi</a><a href="/kutch-rann-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Kutch taxi</a><a href="/statue-of-unity-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Statue of Unity taxi</a><a href="/saputara-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Saputara taxi</a><a href="/ambaji-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Ambaji taxi</a><a href="/modhera-patan-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Modhera and Patan taxi</a></div></div></section>
-    </main>
 
-    <footer class="bg-brand-navyDark text-slate-300 py-10 text-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
-            <div>
-                <p class="font-display font-extrabold italic text-white text-lg">CABIDO TAXI &amp; TOURISM</p>
-                <p class="mt-2 text-slate-400">Taxi, cab and tour packages across Gujarat.</p>
+    <!-- Popular Tour Packages -->
+    <section id="packages" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-brand-orange font-bold text-xs sm:text-sm uppercase tracking-widest">Curated Gujarat Yatras</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">Popular Tour Packages</h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                Customizable family & group tour packages starting from Junagadh, Rajkot, and Ahmedabad with comfortable AC vehicles and local expertise.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+            <!-- Package 1 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-slate-100 transition flex flex-col group">
+                <div class="relative h-48 overflow-hidden bg-brand-navy">
+                    <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80" alt="Junagadh & Girnar Darshan" onerror="this.src='https://placehold.co/600x400/002663/FFFFFF?text=Girnar+Darshan'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-3 left-3 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                        1 Day Tour
+                    </div>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display font-bold text-lg text-brand-navy leading-snug">Junagadh & Girnar Darshan</h3>
+                        <p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-orange"></i> Bhavnath • Ropeway • Uparkot
+                        </p>
+                        <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Bhavnath Mahadev & Girnar Ropeway drop/pickup</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Uparkot Fort, Mahabat Maqbara & Damodar Kund</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Sakkarbaug Zoo & Narsinh Mehta Lake</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex flex-col gap-2">
+                        <button onclick="openBookingModal('Junagadh & Girnar Darshan (1 Day)')" class="w-full bg-brand-navy hover:bg-brand-navyDark text-white font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+                            Book Package
+                        </button>
+                        <button onclick="sendDirectWhatsApp('Junagadh & Girnar Darshan (1 Day)')" class="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
             </div>
-            <div>
-                <p class="font-semibold text-white mb-2">Contact</p>
-                <p>Dattatreya, Bhavnath, Junagadh, Gujarat 362001</p>
-                <p class="mt-1"><a href="tel:+919023556476" class="hover:text-white">90235 56476</a> &middot; <a href="mailto:cabidotaxi@gmail.com" class="hover:text-white">cabidotaxi@gmail.com</a></p>
+
+            <!-- Package 2 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-slate-100 transition flex flex-col group">
+                <div class="relative h-48 overflow-hidden bg-brand-navy">
+                    <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=800&q=80" alt="Somnath & Diu Coastal Trip" onerror="this.src='https://placehold.co/600x400/002663/FFFFFF?text=Somnath+%26+Diu'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-3 left-3 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                        2 Days / 1 Night
+                    </div>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display font-bold text-lg text-brand-navy leading-snug">Somnath & Diu Coastal Trip</h3>
+                        <p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-orange"></i> Jyotirlinga • Bhalka Tirth • Diu
+                        </p>
+                        <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Somnath Temple Aarti & Light/Sound Show</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Triveni Sangam, Bhalka Tirth & Gita Mandir</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Nagoa Beach, Diu Fort & Gangeshwar Temple</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex flex-col gap-2">
+                        <button onclick="openBookingModal('Somnath & Diu Coastal Trip (2D/1N)')" class="w-full bg-brand-navy hover:bg-brand-navyDark text-white font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+                            Book Package
+                        </button>
+                        <button onclick="sendDirectWhatsApp('Somnath & Diu Coastal Trip (2 Days / 1 Night)')" class="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
             </div>
-            <div>
-                <p class="font-semibold text-white mb-2">Destinations</p>
-                <p class="leading-7"><a href="/junagadh-taxi" class="hover:text-white">Junagadh</a> &middot; <a href="/somnath-taxi" class="hover:text-white">Somnath</a> &middot; <a href="/dwarka-taxi" class="hover:text-white">Dwarka</a> &middot; <a href="/sasan-gir-safari-taxi" class="hover:text-white">Sasan Gir</a> &middot; <a href="/porbandar-taxi" class="hover:text-white">Porbandar</a> &middot; <a href="/diu-taxi" class="hover:text-white">Diu</a> &middot; <a href="/rajkot-taxi" class="hover:text-white">Rajkot</a> &middot; <a href="/jamnagar-taxi" class="hover:text-white">Jamnagar</a> &middot; <a href="/bhavnagar-taxi" class="hover:text-white">Bhavnagar</a> &middot; <a href="/kutch-rann-taxi" class="hover:text-white">Kutch &amp; Rann</a> &middot; <a href="/ahmedabad-taxi" class="hover:text-white">Ahmedabad</a> &middot; <a href="/statue-of-unity-taxi" class="hover:text-white">Statue of Unity</a> &middot; <a href="/modhera-patan-taxi" class="hover:text-white">Modhera &amp; Patan</a> &middot; <a href="/saputara-taxi" class="hover:text-white">Saputara</a> &middot; <a href="/vadodara-taxi" class="hover:text-white">Vadodara</a> &middot; <a href="/ambaji-taxi" class="hover:text-white">Ambaji</a></p>
+
+            <!-- Package 3 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-slate-100 transition flex flex-col group">
+                <div class="relative h-48 overflow-hidden bg-brand-navy">
+                    <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80" alt="Dwarka & Bet Dwarka Spiritual Tour" onerror="this.src='https://placehold.co/600x400/002663/FFFFFF?text=Dwarka+Spiritual+Tour'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-3 left-3 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                        3 Days / 2 Nights
+                    </div>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display font-bold text-lg text-brand-navy leading-snug">Dwarka & Bet Dwarka Tour</h3>
+                        <p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-orange"></i> Dwarkadhish • Nageshwar • Porbandar
+                        </p>
+                        <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Dwarkadhish Temple, Gomti Ghat & Sudama Setu</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Bet Dwarka Ferry, Nageshwar Jyotirlinga & Rukmini Temple</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>En-route Kirti Mandir (Porbandar) & Madhavpur Beach</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex flex-col gap-2">
+                        <button onclick="openBookingModal('Dwarka & Bet Dwarka Spiritual Tour (3D/2N)')" class="w-full bg-brand-navy hover:bg-brand-navyDark text-white font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+                            Book Package
+                        </button>
+                        <button onclick="sendDirectWhatsApp('Dwarka & Bet Dwarka Spiritual Tour (3 Days / 2 Nights)')" class="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Package 4 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-slate-100 transition flex flex-col group">
+                <div class="relative h-48 overflow-hidden bg-brand-navy">
+                    <img src="https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?auto=format&fit=crop&w=800&q=80" alt="Sasan Gir Jungle Safari" onerror="this.src='https://placehold.co/600x400/002663/FFFFFF?text=Sasan+Gir+Safari'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-3 left-3 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                        2 Days / 1 Night
+                    </div>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display font-bold text-lg text-brand-navy leading-snug">Sasan Gir Safari & Temple Tour</h3>
+                        <p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-orange"></i> Gir National Park • Devalia • Kankai
+                        </p>
+                        <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Asiatic Lion Gypsy Safari & Devalia Safari Park</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Kankai Mataji Temple & Tulsishyam Hot Springs</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-orange shrink-0 mt-0.5"></i>
+                                <span>Resort transfer & flexible pickup from Junagadh</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex flex-col gap-2">
+                        <button onclick="openBookingModal('Sasan Gir Jungle Safari & Temple Tour (2D/1N)')" class="w-full bg-brand-navy hover:bg-brand-navyDark text-white font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+                            Book Package
+                        </button>
+                        <button onclick="sendDirectWhatsApp('Sasan Gir Jungle Safari & Temple Tour (2 Days / 1 Night)')" class="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-1.5">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section id="services" class="py-16 sm:py-24 bg-white border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-orange font-bold text-xs sm:text-sm uppercase tracking-widest">What We Offer</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">Comprehensive Travel Services</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Whether you need a quick local ride in Junagadh or a multi-day Gujarat pilgrimage coach, we have you covered.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6">
+                <!-- Service 1 -->
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-orange/40 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="landmark" class="w-6 h-6 text-brand-orange"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Local Sightseeing</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Full-day and half-day cabs for Bhavnath Taleti, Girnar Ropeway, Uparkot, and all Junagadh heritage attractions.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-orange/40 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="route" class="w-6 h-6 text-brand-orange"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Outstation Cabs</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Affordable One-Way drops & Round-Trip taxis to Somnath, Dwarka, Rajkot, Ahmedabad, Surat, Vadodara & Bhuj.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-orange/40 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="plane" class="w-6 h-6 text-brand-orange"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Airport & Railway Transfers</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Punctual 24/7 pickup and drop services for Rajkot (Hirasar) Airport, Keshod Airport, Ahmedabad Airport & Junagadh Station.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-orange/40 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="bus" class="w-6 h-6 text-brand-orange"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Tempo Traveller & Bus</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Spacious push-back AC Tempo Travellers & Luxury Buses for large family yatras, weddings, and corporate tours.
+                    </p>
+                </div>
+                <!-- Service: Corporate Travel -->
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-orange/40 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="briefcase" class="w-6 h-6 text-brand-orange"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Corporate Travel</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Reliable monthly and daily cab services for offices, staff pick-up and drop, client visits and business trips with proper billing.
+                    </p>
+                </div>
+
+                <!-- Service: Door to Door Travel Services -->
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-orange/40 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="home" class="w-6 h-6 text-brand-orange"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">Door to Door Travel Services</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Pickup from your doorstep and drop right at your destination, so no changing vehicles and no waiting at stations or stands.
+                    </p>
+                </div>
+
+                <!-- Service: One-way Drops / Round Trips -->
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-brand-orange/40 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="arrow-left-right" class="w-6 h-6 text-brand-orange"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">One-way Drops / Round Trips</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Pay only for the way you travel: one-way drops anywhere in Gujarat, or comfortable round trips with a waiting driver.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Fleet Section -->
+    <section id="fleet" class="bt-fleet">
+<style>
+.bt-fleet{max-width:980px;margin:0 auto;padding:40px 14px}
+.bt-fleet h2{text-align:center;color:#002a6c;font-size:30px;font-weight:800;margin-bottom:20px}
+.bt-card{border:1px solid #d5dbe5;border-radius:10px;background:#fff;margin:18px 0;overflow:hidden;box-shadow:0 3px 10px rgba(0,42,108,.10)}
+.bt-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px}
+.bt-photo{flex:1 1 250px;aspect-ratio:400/220}
+.bt-info{flex:2 1 260px;color:#333}
+.bt-info h3{font-size:22px;font-weight:800;color:#111827}
+.bt-info em{display:block;margin-bottom:8px;color:#4b5563}
+.bt-info div{margin:5px 0;font-size:14px}
+.bt-btn{display:inline-block;margin-top:10px;background:#ff7a00;color:#fff;padding:11px 24px;border-radius:6px;font-weight:800;text-transform:uppercase}
+.bt-bar{background:#002a6c;color:#fff;padding:9px 16px;font-size:14px;font-weight:700}
+</style>
+<h2>Our Cars</h2>
+<div id="bt-list"></div>
+<script>
+(function(){
+  var art={"hatch": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"100%\"><defs><linearGradient id=\"cbB\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"/><stop offset=\".6\" stop-color=\"#eceff3\"/><stop offset=\"1\" stop-color=\"#b9c0ca\"/></linearGradient><linearGradient id=\"cbG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6d8296\"/><stop offset=\".5\" stop-color=\"#1d2a38\"/><stop offset=\"1\" stop-color=\"#3c5064\"/></linearGradient><radialGradient id=\"cbR\"><stop offset=\"0\" stop-color=\"#f4f6f8\"/><stop offset=\"1\" stop-color=\"#9aa2ae\"/></radialGradient></defs><ellipse cx=\"205\" cy=\"190\" rx=\"180\" ry=\"12\" fill=\"#000\" opacity=\".16\"/><ellipse cx=\"70\" cy=\"172\" rx=\"14\" ry=\"24\" fill=\"#0e1116\"/><path d=\"M40 168L41 123Q46 111 72 108L122 101L170 61Q179 53 195 53L282 53Q306 55 318 72L340 102Q348 112 347 130L345 160Q343 170 330 171L170 181L60 178Q42 178 40 168Z\" fill=\"url(#cbB)\" stroke=\"#7f8896\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M129 101L173 64Q181 59 192 59L218 60L190 102Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M202 102L228 61L256 61L256 99Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M263 61L290 62Q303 66 310 78L324 97L263 98Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M196 105L196 165M259 100L259 160M310 100L308 135\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M188 110Q270 103 342 108\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M46 116Q110 122 188 108\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M80 108Q110 112 140 101\" fill=\"none\" stroke=\"#c3c9d1\"/><path d=\"M148 122L186 113L183 128L154 135Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M43 122L66 121L68 134L44 132Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M70 122L146 124L137 144L79 142Z\" fill=\"#1c222b\" stroke=\"#aab2bd\" stroke-width=\"2.5\"/><path d=\"M74 129L143 131M77 136L140 138\" fill=\"none\" stroke=\"#cfd5dd\" stroke-width=\"2\"/><path d=\"M58 155L156 158L146 174L70 172Z\" fill=\"#242a33\" /><rect x=\"86\" y=\"147\" width=\"42\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#333\"/><ellipse cx=\"208\" cy=\"170\" rx=\"28\" ry=\"34\" fill=\"#1b1f26\"/><ellipse cx=\"208\" cy=\"170\" rx=\"22\" ry=\"28\" fill=\"#0e1116\"/><ellipse cx=\"206\" cy=\"170\" rx=\"14\" ry=\"18\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M206 170L218.8 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L193.2 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"206\" cy=\"170\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><ellipse cx=\"330\" cy=\"166\" rx=\"25\" ry=\"31\" fill=\"#1b1f26\"/><ellipse cx=\"330\" cy=\"166\" rx=\"19\" ry=\"25\" fill=\"#0e1116\"/><ellipse cx=\"328\" cy=\"166\" rx=\"12\" ry=\"16\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M328 166L339.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L317.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"328\" cy=\"166\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><path d=\"M182 101Q184 90 200 92L204 103Q192 107 182 101Z\" fill=\"#e9ecf0\" stroke=\"#6f7885\"/><path d=\"M222 118h14M290 116h14\" fill=\"none\" stroke=\"#59616d\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "sedan": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"100%\"><defs><linearGradient id=\"cbB\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"/><stop offset=\".6\" stop-color=\"#eceff3\"/><stop offset=\"1\" stop-color=\"#b9c0ca\"/></linearGradient><linearGradient id=\"cbG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6d8296\"/><stop offset=\".5\" stop-color=\"#1d2a38\"/><stop offset=\"1\" stop-color=\"#3c5064\"/></linearGradient><radialGradient id=\"cbR\"><stop offset=\"0\" stop-color=\"#f4f6f8\"/><stop offset=\"1\" stop-color=\"#9aa2ae\"/></radialGradient></defs><ellipse cx=\"205\" cy=\"190\" rx=\"180\" ry=\"12\" fill=\"#000\" opacity=\".16\"/><ellipse cx=\"70\" cy=\"172\" rx=\"14\" ry=\"24\" fill=\"#0e1116\"/><path d=\"M40 168L41 123Q46 111 72 108L122 101L175 69Q185 62 200 62L268 62Q288 64 302 76L328 97L364 102Q376 108 376 124L373 158Q370 170 354 171L170 181L60 178Q42 178 40 168Z\" fill=\"url(#cbB)\" stroke=\"#7f8896\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M132 101L177 73Q185 67 196 67L222 68L192 103Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M204 102L231 68L259 68L259 99Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M266 68Q286 69 297 79L317 96L266 98Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M197 105L197 165M262 100L262 160M320 99L318 140\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M188 111Q280 103 370 107\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M46 116Q110 122 188 108\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M80 108Q110 112 140 101\" fill=\"none\" stroke=\"#c3c9d1\"/><path d=\"M148 122L186 113L183 128L154 135Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M43 122L66 121L68 134L44 132Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M70 122L146 124L137 144L79 142Z\" fill=\"#1c222b\" stroke=\"#aab2bd\" stroke-width=\"2.5\"/><path d=\"M74 129L143 131M77 136L140 138\" fill=\"none\" stroke=\"#cfd5dd\" stroke-width=\"2\"/><path d=\"M58 155L156 158L146 174L70 172Z\" fill=\"#242a33\" /><rect x=\"86\" y=\"147\" width=\"42\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#333\"/><ellipse cx=\"208\" cy=\"170\" rx=\"28\" ry=\"34\" fill=\"#1b1f26\"/><ellipse cx=\"208\" cy=\"170\" rx=\"22\" ry=\"28\" fill=\"#0e1116\"/><ellipse cx=\"206\" cy=\"170\" rx=\"14\" ry=\"18\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M206 170L218.8 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L193.2 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"206\" cy=\"170\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><ellipse cx=\"330\" cy=\"166\" rx=\"25\" ry=\"31\" fill=\"#1b1f26\"/><ellipse cx=\"330\" cy=\"166\" rx=\"19\" ry=\"25\" fill=\"#0e1116\"/><ellipse cx=\"328\" cy=\"166\" rx=\"12\" ry=\"16\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M328 166L339.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L317.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"328\" cy=\"166\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><path d=\"M182 101Q184 90 200 92L204 103Q192 107 182 101Z\" fill=\"#e9ecf0\" stroke=\"#6f7885\"/><path d=\"M222 118h14M290 116h14\" fill=\"none\" stroke=\"#59616d\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "mpv": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"100%\"><defs><linearGradient id=\"cbB\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"/><stop offset=\".6\" stop-color=\"#eceff3\"/><stop offset=\"1\" stop-color=\"#b9c0ca\"/></linearGradient><linearGradient id=\"cbG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6d8296\"/><stop offset=\".5\" stop-color=\"#1d2a38\"/><stop offset=\"1\" stop-color=\"#3c5064\"/></linearGradient><radialGradient id=\"cbR\"><stop offset=\"0\" stop-color=\"#f4f6f8\"/><stop offset=\"1\" stop-color=\"#9aa2ae\"/></radialGradient></defs><ellipse cx=\"205\" cy=\"190\" rx=\"180\" ry=\"12\" fill=\"#000\" opacity=\".16\"/><ellipse cx=\"70\" cy=\"172\" rx=\"14\" ry=\"24\" fill=\"#0e1116\"/><path d=\"M40 168L41 123Q46 111 72 108L120 100L170 56Q178 49 195 48L300 49Q330 51 345 69L366 103Q376 113 375 130L372 160Q370 170 354 171L170 181L60 178Q42 178 40 168Z\" fill=\"url(#cbB)\" stroke=\"#7f8896\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M127 101L173 59Q180 54 192 54L220 55L191 102Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M202 102L229 57L262 57L262 99Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M269 57L309 58L316 97L269 98Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M317 61Q334 65 342 79L353 96L323 97Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M196 105L196 165M265 100L265 160M320 99L322 135\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M188 110Q280 103 368 108\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M46 116Q110 122 188 108\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M80 108Q110 112 140 101\" fill=\"none\" stroke=\"#c3c9d1\"/><path d=\"M148 122L186 113L183 128L154 135Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M43 122L66 121L68 134L44 132Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M70 122L146 124L137 144L79 142Z\" fill=\"#1c222b\" stroke=\"#aab2bd\" stroke-width=\"2.5\"/><path d=\"M74 129L143 131M77 136L140 138\" fill=\"none\" stroke=\"#cfd5dd\" stroke-width=\"2\"/><path d=\"M58 155L156 158L146 174L70 172Z\" fill=\"#242a33\" /><rect x=\"86\" y=\"147\" width=\"42\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#333\"/><ellipse cx=\"208\" cy=\"170\" rx=\"28\" ry=\"34\" fill=\"#1b1f26\"/><ellipse cx=\"208\" cy=\"170\" rx=\"22\" ry=\"28\" fill=\"#0e1116\"/><ellipse cx=\"206\" cy=\"170\" rx=\"14\" ry=\"18\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M206 170L218.8 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L193.2 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"206\" cy=\"170\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><ellipse cx=\"330\" cy=\"166\" rx=\"25\" ry=\"31\" fill=\"#1b1f26\"/><ellipse cx=\"330\" cy=\"166\" rx=\"19\" ry=\"25\" fill=\"#0e1116\"/><ellipse cx=\"328\" cy=\"166\" rx=\"12\" ry=\"16\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M328 166L339.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L317.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"328\" cy=\"166\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><path d=\"M182 101Q184 90 200 92L204 103Q192 107 182 101Z\" fill=\"#e9ecf0\" stroke=\"#6f7885\"/><path d=\"M222 118h14M290 116h14\" fill=\"none\" stroke=\"#59616d\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "van": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" width=\"100%\" height=\"100%\"><defs><linearGradient id=\"cbB\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"/><stop offset=\".6\" stop-color=\"#eceff3\"/><stop offset=\"1\" stop-color=\"#b9c0ca\"/></linearGradient><linearGradient id=\"cbG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6d8296\"/><stop offset=\".5\" stop-color=\"#1d2a38\"/><stop offset=\"1\" stop-color=\"#3c5064\"/></linearGradient><radialGradient id=\"cbR\"><stop offset=\"0\" stop-color=\"#f4f6f8\"/><stop offset=\"1\" stop-color=\"#9aa2ae\"/></radialGradient></defs><ellipse cx=\"205\" cy=\"190\" rx=\"180\" ry=\"12\" fill=\"#000\" opacity=\".16\"/><ellipse cx=\"70\" cy=\"172\" rx=\"14\" ry=\"24\" fill=\"#0e1116\"/><path d=\"M40 168L41 118Q46 108 66 104L100 42Q108 30 128 29L352 30Q376 32 377 52L376 158Q374 170 356 171L170 181L60 178Q42 178 40 168Z\" fill=\"url(#cbB)\" stroke=\"#7f8896\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M80 101L107 47Q112 39 124 39L184 39L172 101Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M188 41L222 41L222 96L182 99Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M229 41h36v54h-36Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M271 41h36v54h-36Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M313 41h36v54h-36Z\" fill=\"url(#cbG)\" stroke=\"#2b333d\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M180 104L180 168M226 99L226 162M310 98L310 140\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M188 110Q280 103 374 106\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M46 116Q110 122 188 108\" fill=\"none\" stroke=\"#8d96a3\" stroke-width=\"1.2\"/><path d=\"M80 108Q110 112 140 101\" fill=\"none\" stroke=\"#c3c9d1\"/><path d=\"M148 122L186 113L183 128L154 135Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M43 122L66 121L68 134L44 132Z\" fill=\"#c9d6e3\" stroke=\"#2b333d\" stroke-width=\"1.5\"/><path d=\"M70 122L146 124L137 144L79 142Z\" fill=\"#1c222b\" stroke=\"#aab2bd\" stroke-width=\"2.5\"/><path d=\"M74 129L143 131M77 136L140 138\" fill=\"none\" stroke=\"#cfd5dd\" stroke-width=\"2\"/><path d=\"M58 155L156 158L146 174L70 172Z\" fill=\"#242a33\" /><rect x=\"86\" y=\"147\" width=\"42\" height=\"11\" rx=\"2\" fill=\"#fff\" stroke=\"#333\"/><ellipse cx=\"208\" cy=\"170\" rx=\"28\" ry=\"34\" fill=\"#1b1f26\"/><ellipse cx=\"208\" cy=\"170\" rx=\"22\" ry=\"28\" fill=\"#0e1116\"/><ellipse cx=\"206\" cy=\"170\" rx=\"14\" ry=\"18\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M206 170L218.8 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 185.4\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 179.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L193.2 170.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L195.7 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L202.1 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L209.9 154.6\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M206 170L216.3 160.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"206\" cy=\"170\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><ellipse cx=\"330\" cy=\"166\" rx=\"25\" ry=\"31\" fill=\"#1b1f26\"/><ellipse cx=\"330\" cy=\"166\" rx=\"19\" ry=\"25\" fill=\"#0e1116\"/><ellipse cx=\"328\" cy=\"166\" rx=\"12\" ry=\"16\" fill=\"url(#cbR)\" stroke=\"#7b838f\"/><path d=\"M328 166L339.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 179.8\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 174.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L317.0 166.0\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L319.1 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L324.6 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L331.4 152.2\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><path d=\"M328 166L336.9 157.5\" stroke=\"#6b7380\" stroke-width=\"2.5\"/><ellipse cx=\"328\" cy=\"166\" rx=\"4\" ry=\"5\" fill=\"#dfe3e8\"/><path d=\"M182 101Q184 90 200 92L204 103Q192 107 182 101Z\" fill=\"#e9ecf0\" stroke=\"#6f7885\"/><path d=\"M222 118h14M290 116h14\" fill=\"none\" stroke=\"#59616d\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"};
+  var cars=[["Maruti Wagon R", "hatch", "4+1 seater AC Cab", "2 medium bags"], ["Maruti Swift Dzire", "sedan", "4+1 seater AC Cab", "2 large + 2 small bags"], ["Maruti Ertiga", "mpv", "6+1 seater AC Cab", "3 bags"], ["Toyota Rumion", "mpv", "6+1 seater AC Cab", "3 bags"], ["Toyota Innova", "mpv", "6+1 seater AC Cab", "4 bags"], ["Innova Crysta", "mpv", "6+1 seater AC Cab", "4 bags"], ["Premium Sedan (City / Verna)", "sedan", "4+1 seater AC Cab", "3 large bags"], ["Luxury SUV (Fortuner / Hycross)", "mpv", "6/7 seater AC", "Extra luggage space"], ["Tempo Traveller", "van", "12 / 17 seater AC", "Group luggage space"], ["Mini Bus", "van", "20-26 seater AC", "Group luggage space"], ["Luxury Coach Bus", "van", "27-56 seater AC / Non-AC", "Large luggage space"]];
+  document.getElementById("bt-list").innerHTML=cars.map(function(c){
+    var msg=encodeURIComponent("Hello Cabido Taxi & Tourism, I want to book "+c[0]);
+    return '<div class="bt-card"><div class="bt-row"><div class="bt-photo" role="img" aria-label="'+c[0]+'">'+art[c[1]]+'</div><div class="bt-info"><h3>'+c[0]+'</h3><em>'+c[2]+'</em><div>👨‍✈️ Experienced driver</div><div>🧳 '+c[3]+'</div><a class="bt-btn" href="https://wa.me/919023556476?text='+msg+'">Select Car</a></div></div><div class="bt-bar">🚕 Luggage carrier: ask on WhatsApp</div></div>';
+  }).join("");
+})();
+</script>
+</section>
+
+    <!-- Gujarat Tourist Places We Cover (SEO content) -->
+    <section id="destinations" class="py-16 sm:py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-brand-orange font-bold text-xs sm:text-sm uppercase tracking-widest">Taxi &amp; Tour Service Across Gujarat</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">Gujarat Tourist Places We Cover</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">From Junagadh and Girnar to Somnath, Dwarka, Sasan Gir, the White Rann of Kutch and the Statue of Unity, Cabido Taxi &amp; Tourism offers taxi, cab and tour packages for every major tourist place in Gujarat.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">Junagadh & Girnar</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Girnar Hill & Taleti</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Bhavnath Mahadev Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Uparkot Fort</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Ashoka Rock Edict</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Sakkarbaug Zoo</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Damodar Kund</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Mahabat Maqbara</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Datar Hill</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">Gir Somnath & Sasan Gir</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Somnath Jyotirlinga Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Sasan Gir Lion Safari</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Devalia Safari Park</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Triveni Sangam</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Bhalka Tirth</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Veraval</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Kamleshwar Dam</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Tulsishyam</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">Dwarka & Porbandar</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Dwarkadhish Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Bet Dwarka</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Nageshwar Jyotirlinga</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Rukmini Devi Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Gopi Talav</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Kirti Mandir Porbandar</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Sudama Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Shivrajpur Beach</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">Rajkot, Jamnagar & Morbi</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Watson Museum Rajkot</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Lakhota Palace Jamnagar</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Bala Hanuman Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Marine National Park</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Gondal Naulakha Palace</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Mani Mandir Morbi</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Khijadiya Bird Sanctuary</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Rajkot Airport Transfers</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">Bhavnagar, Palitana & Diu</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Palitana Shatrunjaya Jain Temples</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Velavadar Blackbuck Park</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Gopnath Beach</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Takhteshwar Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Diu Fort</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Nagoa Beach</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Ship-breaking yard Alang</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Talaja Caves</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">Kutch & Rann</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>White Rann of Kutch (Dhordo)</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Rann Utsav</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Bhuj</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Mandvi Beach</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Dholavira (UNESCO)</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Kala Dungar</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Mata no Madh</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Narayan Sarovar & Koteshwar</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">North Gujarat</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Modhera Sun Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Rani ki Vav, Patan</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Ambaji Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Vadnagar</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Balaram Palace</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Poshina</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Taranga Jain Temple</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Polo Forest, Vijaynagar</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">Ahmedabad, Gandhinagar & Central Gujarat</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Sabarmati Ashram</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Adalaj Stepwell</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Sidi Saiyyed Mosque</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Kankaria Lake</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Akshardham Gandhinagar</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Statue of Unity, Kevadia</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Laxmi Vilas Palace, Vadodara</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Pavagadh & Champaner (UNESCO)</span></li></ul>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-3">South Gujarat</h3>
+                    <ul class="space-y-1.5"><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Saputara Hill Station</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Gira Falls, Dang</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Vansda National Park</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Dandi Salt March Memorial</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Dumas & Tithal Beach</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Udvada Atash Behram</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Surat</span></li><li class="text-sm text-slate-600 flex items-start gap-2"><span class="text-brand-orange">&#9679;</span><span>Daman (nearby)</span></li></ul>
+                </div>
+            </div>
+            <div class="mt-10">
+                <h3 class="font-display font-bold text-xl text-brand-navy text-center mb-4">Browse Taxi &amp; Tour by Destination</h3>
+                <div class="flex flex-wrap justify-center gap-2" id="destLinks"><a href="/junagadh-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Junagadh taxi</a><a href="/bhavnath-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Bhavnath taxi</a><a href="/sasan-gir-safari-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Sasan Gir taxi</a><a href="/somnath-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Somnath taxi</a><a href="/porbandar-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Porbandar taxi</a><a href="/dwarka-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Dwarka taxi</a><a href="/jamnagar-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Jamnagar taxi</a><a href="/amreli-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Amreli taxi</a><a href="/palitana-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Palitana taxi</a><a href="/bhavnagar-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Bhavnagar taxi</a><a href="/botad-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Botad taxi</a><a href="/sarangpur-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Sarangpur taxi</a><a href="/rajkot-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Rajkot taxi</a><a href="/ahmedabad-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Ahmedabad taxi</a><a href="/vadodara-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Vadodara taxi</a><a href="/mehsana-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Mehsana taxi</a><a href="/surat-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Surat taxi</a><a href="/diu-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Diu taxi</a><a href="/kutch-rann-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Kutch taxi</a><a href="/statue-of-unity-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Statue of Unity taxi</a><a href="/saputara-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Saputara taxi</a><a href="/ambaji-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Ambaji taxi</a><a href="/modhera-patan-taxi" class="px-3 py-2 rounded-full bg-white border border-slate-200 text-sm text-brand-navy font-medium hover:border-brand-orange hover:text-brand-orange transition">Modhera and Patan taxi</a></div>
+            </div>
+            <p class="text-center text-sm text-slate-500 mt-8">Popular routes: Junagadh to Somnath taxi &middot; Junagadh to Dwarka taxi &middot; Junagadh to Sasan Gir cab &middot; Rajkot Airport to Junagadh taxi &middot; Ahmedabad to Junagadh cab &middot; Somnath to Dwarka taxi &middot; Junagadh to Statue of Unity tour</p>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 sm:py-20 bg-brand-navy text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-orange font-bold text-xs sm:text-sm uppercase tracking-widest">The Cabido Promise</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-2">Why Travel With Us?</h2>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6">
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center mb-4">
+                        <i data-lucide="headset" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg mb-2">24/7 Live Support</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Round-the-clock assistance for early morning Girnar pickups, late-night train arrivals, or itinerary changes.
+                    </p>
+                </div>
+
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center mb-4">
+                        <i data-lucide="user-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg mb-2">Experienced & Polite Drivers</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Courteous, verified chauffeurs who know every temple route, highway, and local restaurant across Saurashtra.
+                    </p>
+                </div>
+
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center mb-4">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg mb-2">Clean & Sanitized Vehicles</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Every car and coach is thoroughly washed, sanitized, and mechanically inspected before every single trip.
+                    </p>
+                </div>
+
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center mb-4">
+                        <i data-lucide="indian-rupee" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg mb-2">Transparent Pricing</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Clear per-km and package rates upfront with zero hidden charges—complete peace of mind for your family.
+                    </p>
+                </div>
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center mb-4">
+                        <i data-lucide="shield" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg mb-2">Safe & Reliable Journey</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Careful, well-maintained vehicles and trained drivers, so you and your family reach every destination safely.
+                    </p>
+                </div>
+
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center mb-4">
+                        <i data-lucide="clock" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg mb-2">On Time Every Time</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Prompt pickups for early morning Girnar darshan, train arrivals and airport transfers, so you never wait.
+                    </p>
+                </div>
+
+                <div class="w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                    <div class="w-12 h-12 rounded-xl bg-brand-orange/20 text-brand-orange flex items-center justify-center mb-4">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg mb-2">Family & Group Travel</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Comfortable cars, Tempo Travellers and buses for families, yatra groups, weddings and school trips.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Interactive WhatsApp Message Generator Section -->
+    <section id="contact" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+            <!-- Contact Details -->
+            <div class="lg:col-span-5 space-y-6">
+                <div>
+                    <span class="text-brand-orange font-bold text-xs sm:text-sm uppercase tracking-widest">Get In Touch</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">Plan Your Next Yatra</h2>
+                    <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                        Have questions about custom Gujarat tour itineraries, hotel + cab combos, or group discounts? Reach out directly!
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center shrink-0">
+                            <i data-lucide="map-pin" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-brand-navy text-sm">Office Address</h4>
+                            <p class="text-sm text-slate-600 mt-0.5">Near Bhavnath Taleti, Girnar Road, Junagadh, Gujarat - 362004</p>
+                            <a href="https://share.google/4N8Kb92d7bAasBSVb" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-brand-orange hover:underline mt-1.5">
+                                <span>Open on Google Maps</span>
+                                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center shrink-0">
+                            <i data-lucide="phone-call" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-brand-navy text-sm">24/7 Booking Helpline</h4>
+                            <p class="text-sm mt-0.5"><a href="tel:+919023556476" class="text-brand-orange font-semibold hover:underline">+91 90235 56476</a></p>
+                            <p class="text-xs text-slate-400 mt-0.5">Available on Call & WhatsApp</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 p-4 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center shrink-0">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-brand-navy text-sm">Email Inquiry</h4>
+                            <p class="text-sm text-slate-600 mt-0.5">cabidotaxi@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Booking & WhatsApp Message Generator -->
+            <div class="lg:col-span-7 bg-white rounded-2xl shadow-lg border border-slate-100 p-6 sm:p-8">
+                <span class="text-brand-orange font-bold text-xs uppercase tracking-widest">Get a Free Quote</span>
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy mt-1">Plan Your Trip With Us</h3>
+                <p class="text-sm text-slate-500 mt-1.5 mb-7">Share your trip details and our team will get back to you quickly with the best fare and vehicle options.</p>
+
+                <form id="contactInquiryForm" class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-x-6 gap-y-6">
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500">Full Name *</label>
+                            <input type="text" id="custName" required placeholder="Enter your name" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500">Phone / WhatsApp Number *</label>
+                            <input type="tel" id="custPhone" required placeholder="+91 98XXX XXXXX" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-x-6 gap-y-6">
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500">Select Tour / Service</label>
+                            <select id="custService" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                                <option value="Junagadh & Girnar Darshan (1 Day)">Junagadh & Girnar Darshan (1 Day)</option>
+                                <option value="Somnath & Diu Coastal Trip (2D/1N)">Somnath & Diu Coastal Trip (2D/1N)</option>
+                                <option value="Dwarka & Bet Dwarka Tour (3D/2N)">Dwarka & Bet Dwarka Tour (3D/2N)</option>
+                                <option value="Sasan Gir Safari & Temple Tour (2D/1N)">Sasan Gir Safari & Temple Tour (2D/1N)</option>
+                                <option value="Outstation One-Way / Round-Trip Cab">Outstation One-Way / Round-Trip Cab</option>
+                                <option value="Airport / Railway Station Transfer">Airport / Railway Station Transfer</option>
+                                <option value="Tempo Traveller / Bus Group Rental">Tempo Traveller / Bus Group Rental</option>
+                                <option value="Corporate Travel">Corporate Travel</option>
+                                <option value="Door to Door Travel Service">Door to Door Travel Service</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500">Preferred Vehicle</label>
+                            <select id="custVehicle" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                            <optgroup label="Hatchback (4+1 Seater)">
+                                <option value="Maruti Wagon R">Maruti Wagon R</option>
+                                <option value="Maruti Celerio">Maruti Celerio</option>
+                                <option value="Maruti Swift">Maruti Swift</option>
+                                <option value="Maruti Alto">Maruti Alto</option>
+                                <option value="Hyundai i10 / Grand i10">Hyundai i10 / Grand i10</option>
+                                <option value="Tata Tiago">Tata Tiago</option>
+                            </optgroup>
+                            <optgroup label="Sedan (4+1 Seater)">
+                                <option value="Maruti Swift Dzire">Maruti Swift Dzire</option>
+                                <option value="Toyota Etios">Toyota Etios</option>
+                                <option value="Hyundai Aura">Hyundai Aura</option>
+                                <option value="Honda Amaze">Honda Amaze</option>
+                                <option value="Tata Tigor">Tata Tigor</option>
+                                <option value="Maruti Ciaz">Maruti Ciaz</option>
+                            </optgroup>
+                            <optgroup label="Premium Sedan (4+1 Seater)">
+                                <option value="Honda City">Honda City</option>
+                                <option value="Hyundai Verna">Hyundai Verna</option>
+                                <option value="Skoda Slavia / VW Virtus">Skoda Slavia / VW Virtus</option>
+                            </optgroup>
+                            <optgroup label="SUV / MUV (6-7 Seater)">
+                                <option value="Maruti Ertiga">Maruti Ertiga</option>
+                                <option value="Toyota Rumion">Toyota Rumion</option>
+                                <option value="Toyota Innova">Toyota Innova</option>
+                                <option value="Toyota Innova Crysta">Toyota Innova Crysta</option>
+                                <option value="Kia Carens">Kia Carens</option>
+                                <option value="Mahindra Marazzo">Mahindra Marazzo</option>
+                                <option value="Mahindra Bolero">Mahindra Bolero</option>
+                                <option value="Mahindra Scorpio">Mahindra Scorpio</option>
+                                <option value="Mahindra XUV700">Mahindra XUV700</option>
+                                <option value="Mahindra Xylo">Mahindra Xylo</option>
+                                <option value="Renault Triber / Maruti Eeco (Van)">Renault Triber / Maruti Eeco (Van)</option>
+                            </optgroup>
+                            <optgroup label="Luxury SUV">
+                                <option value="Toyota Fortuner">Toyota Fortuner</option>
+                                <option value="Toyota Innova Hycross">Toyota Innova Hycross</option>
+                                <option value="Ford Endeavour / MG Gloster">Ford Endeavour / MG Gloster</option>
+                            </optgroup>
+                            <optgroup label="Tempo Traveller / Van">
+                                <option value="Tempo Traveller (9 Seater)">Tempo Traveller (9 Seater)</option>
+                                <option value="Tempo Traveller (12 Seater)">Tempo Traveller (12 Seater)</option>
+                                <option value="Tempo Traveller (14 Seater)">Tempo Traveller (14 Seater)</option>
+                                <option value="Tempo Traveller (17 Seater)">Tempo Traveller (17 Seater)</option>
+                                <option value="Tempo Traveller (Luxury Pushback)">Tempo Traveller (Luxury Pushback)</option>
+                                <option value="Maxi Cab (9-10 Seater)">Maxi Cab (9-10 Seater)</option>
+                            </optgroup>
+                            <optgroup label="Bus (Group)">
+                                <option value="Mini Bus (20-26 Seater)">Mini Bus (20-26 Seater)</option>
+                                <option value="Luxury Coach Bus (27-35 Seater)">Luxury Coach Bus (27-35 Seater)</option>
+                                <option value="Luxury Coach Bus (45-56 Seater)">Luxury Coach Bus (45-56 Seater)</option>
+                                <option value="Sleeper / AC Bus">Sleeper / AC Bus</option>
+                            </optgroup>
+                        </select>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-x-6 gap-y-6">
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500">Travel Date *</label>
+                            <input type="date" id="custDate" required class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500">Number of Passengers</label>
+                            <input type="number" id="custPax" min="1" max="60" value="4" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-medium text-slate-500">Pickup Location & Special Requests</label>
+                        <textarea id="custNotes" rows="2" placeholder="" class="w-full bg-transparent border-0 border-b border-slate-200 focus:border-brand-orange focus:ring-0 focus:outline-none px-0 py-2 text-base font-bold text-slate-900 placeholder:font-normal placeholder:text-slate-400 transition"></textarea>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <button type="submit" class="flex-1 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold py-3.5 px-6 rounded-full shadow-md transition flex items-center justify-center gap-2 text-base">
+                            <span>Send Enquiry</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                        <a href="tel:+919023556476" class="border-2 border-slate-200 hover:border-brand-navy text-brand-navy font-bold py-3 px-6 rounded-full transition flex items-center justify-center gap-2 text-sm">
+                            <i data-lucide="phone-call" class="w-4 h-4"></i>
+                            <span>Call Us</span>
+                        </a>
+                    </div>
+                    <p class="text-xs text-slate-400 text-center sm:text-left">Your enquiry opens in WhatsApp so you can review and send it. We will reply as soon as possible.</p>
+                </form>
+
+                <!-- Live Message Preview Box -->
+                <div id="previewBox" class="hidden mt-5 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="text-xs font-bold uppercase text-brand-navy">Generated Booking Message Preview</span>
+                        <span id="copyBadge" class="hidden text-xs font-semibold text-emerald-600">Copied!</span>
+                    </div>
+                    <pre id="generatedMessageText" class="text-xs text-slate-700 whitespace-pre-wrap font-sans leading-relaxed"></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (matches FAQ structured data) -->
+    <section id="faq" class="py-14 bg-white"><div class="max-w-3xl mx-auto px-4"><h2 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy mb-6">Ahmedabad Taxi: Common Questions</h2><div class="space-y-3"><details class="bg-white rounded-xl border border-slate-200 p-4"><summary class="cursor-pointer font-semibold text-brand-navy">Do you provide Ahmedabad Airport pickup for Junagadh?</summary><p class="text-sm text-slate-600 mt-3 leading-relaxed">Yes. Share your flight number and arrival time.</p></details><details class="bg-white rounded-xl border border-slate-200 p-4"><summary class="cursor-pointer font-semibold text-brand-navy">Is one-way Ahmedabad to Junagadh available?</summary><p class="text-sm text-slate-600 mt-3 leading-relaxed">Yes, ask us for the current one-way quote.</p></details><details class="bg-white rounded-xl border border-slate-200 p-4"><summary class="cursor-pointer font-semibold text-brand-navy">How long does Ahmedabad to Junagadh take?</summary><p class="text-sm text-slate-600 mt-3 leading-relaxed">Roughly 6 hours, depending on traffic and stops.</p></details></div></div></section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navyDark text-slate-300 pt-14 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Brand -->
+                <div>
+                    <div class="inline-flex flex-col items-start">
+                        <div class="bg-white px-3.5 py-1 rounded-xl">
+                            <span class="font-display font-extrabold italic text-brand-navy text-xl tracking-wider block leading-none">
+                                CABIDO
+                            </span>
+                        </div>
+                        <div class="flex items-center mt-1 pl-1">
+                            <svg class="w-12 h-3.5 mr-1.5" viewBox="0 0 100 28" fill="none">
+                                <path d="M2 26C25 10 55 4 98 2C62 6 35 13 18 26H2Z" fill="#FF7A00"/>
+                                <path d="M24 26C40 14 64 7 98 3C68 9 48 16 36 26H24Z" fill="#FF7A00"/>
+                            </svg>
+                            <span class="font-display font-extrabold italic text-white text-xs tracking-wider">
+                                TAXI & TOURISM
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-4 leading-relaxed">
+                        Your trusted local travel partner in Junagadh & Girnar. Offering safe, affordable, and memorable journeys across Gujarat.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="/" class="hover:text-brand-orange transition">Home</a></li>
+                        <li><a href="#packages" class="hover:text-brand-orange transition">Popular Tour Packages</a></li>
+                        <li><a href="#services" class="hover:text-brand-orange transition">Cab & Bus Services</a></li>
+                        <li><a href="#fleet" class="hover:text-brand-orange transition">Our Vehicles</a></li>
+                        <li><a href="#contact" class="hover:text-brand-orange transition">Contact & Booking</a></li>
+                        <li><a href="/nataraj-yatra" class="hover:text-brand-orange transition">NATARAJ.YATRA</a></li>
+                    </ul>
+                </div>
+
+                <!-- Popular Routes -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Popular Routes</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li>Junagadh to Girnar Ropeway & Bhavnath</li>
+                        <li>Junagadh to Somnath & Diu Taxi</li>
+                        <li>Junagadh to Dwarka & Bet Dwarka</li>
+                        <li>Junagadh to Sasan Gir National Park</li>
+                        <li>Rajkot & Ahmedabad Airport Transfers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; <span id="currentYear"></span> Cabido Taxi & Tourism, Junagadh. All rights reserved.</p>
+                <p>Designed with care for comfortable journeys across Gujarat.</p>
             </div>
         </div>
     </footer>
 
-    <div class="fixed bottom-5 left-4 z-40 flex flex-col gap-3">
-        <a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%2C%20I%20want%20a%20taxi%20for%20Ahmedabad." target="_blank" rel="noopener noreferrer" class="rounded-full bg-[#25D366] text-white shadow-xl flex items-center justify-center" aria-label="WhatsApp us" style="width:70px;height:70px"><i class="fa-brands fa-whatsapp" style="font-size:42px" aria-hidden="true"></i></a>
-        <a href="tel:+919023556476" class="rounded-full bg-green-600 text-white shadow-xl flex items-center justify-center" aria-label="Call 90235 56476" style="width:70px;height:70px"><i class="fa-solid fa-phone" style="font-size:32px" aria-hidden="true"></i></a>
+    <!-- Interactive Booking Modal -->
+    <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-100 relative animate-fade-in">
+            <button onclick="closeBookingModal()" class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition" aria-label="Close modal">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-navy text-brand-orange flex items-center justify-center">
+                    <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy">Instant Trip Booking</h3>
+                    <p id="modalSubtitle" class="text-xs font-semibold text-brand-orange">Selected: General Inquiry</p>
+                </div>
+            </div>
+
+            <form id="modalBookingForm" class="space-y-3.5">
+                <input type="hidden" id="modalSelectedItem">
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Your Name *</label>
+                    <input type="text" id="modalName" required placeholder="e.g. Rajesh Patel" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-orange">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Mobile / WhatsApp Number *</label>
+                    <input type="tel" id="modalPhone" required placeholder="+91 98XXX XXXXX" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-orange">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Travel Date *</label>
+                        <input type="date" id="modalDate" required class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-orange">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Passengers</label>
+                        <input type="number" id="modalPax" min="1" max="60" value="4" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-orange">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Pickup Location</label>
+                    <input type="text" id="modalPickup" placeholder="" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-orange">
+                </div>
+
+                <button type="submit" class="w-full mt-2 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold py-3 px-5 rounded-xl shadow-lg shadow-brand-orange/25 transition flex items-center justify-center gap-2 text-sm">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Confirm & Send on WhatsApp</span>
+                </button>
+            </form>
+        </div>
     </div>
+
+    <!-- Floating Toast Notification -->
+    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 hidden bg-brand-navy text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-white/15 flex items-center gap-3 max-w-sm">
+        <div class="w-8 h-8 rounded-full bg-brand-orange flex items-center justify-center shrink-0">
+            <i data-lucide="check" class="w-4 h-4 text-white"></i>
+        </div>
+        <p id="toastText" class="text-xs sm:text-sm font-medium">Booking details prepared!</p>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Set current year in footer & default minimum dates to today
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        const todayStr = new Date().toISOString().split('T')[0];
+        ['heroDate', 'custDate', 'modalDate'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) {
+                el.min = todayStr;
+                el.value = todayStr;
+            }
+        });
+
+        // Business WhatsApp Number Placeholder (Update with real number)
+        const BUSINESS_WHATSAPP = "919023556476";
+
+        // ===== City / Place Suggestions (no API needed) =====
+        // Add or remove places here: [Name, Sub-text]
+        const PLACES = [
+            ["Junagadh", "Junagadh, Gujarat"],
+            ["Bhavnath Taleti", "Girnar Road, Junagadh, Gujarat"],
+            ["Bhavnath Mahadev Temple", "Bhavnath, Junagadh, Gujarat"],
+            ["Girnar Ropeway", "Girnar Taleti, Junagadh, Gujarat"],
+            ["Girnar Taleti", "Junagadh, Gujarat"],
+            ["Uparkot Fort", "Junagadh, Gujarat"],
+            ["Junagadh Railway Station", "Junagadh, Gujarat"],
+            ["Junagadh Bus Stand", "Junagadh, Gujarat"],
+            ["Sakkarbaug Zoo", "Junagadh, Gujarat"],
+            ["Damodar Kund", "Junagadh, Gujarat"],
+            ["Somnath", "Gir Somnath, Gujarat"],
+            ["Somnath Temple", "Somnath, Gujarat"],
+            ["Veraval", "Gir Somnath, Gujarat"],
+            ["Dwarka", "Devbhumi Dwarka, Gujarat"],
+            ["Dwarkadhish Temple", "Dwarka, Gujarat"],
+            ["Bet Dwarka", "Devbhumi Dwarka, Gujarat"],
+            ["Nageshwar Jyotirlinga", "Dwarka, Gujarat"],
+            ["Okha", "Devbhumi Dwarka, Gujarat"],
+            ["Rajkot", "Rajkot, Gujarat"],
+            ["Rajkot Airport (Hirasar)", "Rajkot, Gujarat"],
+            ["Rajkot Railway Station", "Rajkot, Gujarat"],
+            ["Rajkot Bus Stand", "Rajkot, Gujarat"],
+            ["Sasan Gir", "Gir National Park, Gujarat"],
+            ["Sasan Gir National Park", "Gir Somnath, Gujarat"],
+            ["Devalia Safari Park", "Gir, Gujarat"],
+            ["Talala", "Gir Somnath, Gujarat"],
+            ["Diu", "Diu, UT"],
+            ["Una", "Gir Somnath, Gujarat"],
+            ["Keshod Airport", "Keshod, Gujarat"],
+            ["Keshod", "Junagadh, Gujarat"],
+            ["Porbandar", "Porbandar, Gujarat"],
+            ["Kirti Mandir", "Porbandar, Gujarat"],
+            ["Jamnagar", "Jamnagar, Gujarat"],
+            ["Bhavnagar", "Bhavnagar, Gujarat"],
+            ["Amreli", "Amreli, Gujarat"],
+            ["Morbi", "Morbi, Gujarat"],
+            ["Surendranagar", "Surendranagar, Gujarat"],
+            ["Palitana", "Bhavnagar, Gujarat"],
+            ["Bhuj", "Kutch, Gujarat"],
+            ["Gandhidham", "Kutch, Gujarat"],
+            ["Ahmedabad", "Ahmedabad, Gujarat"],
+            ["Ahmedabad Airport", "Ahmedabad, Gujarat"],
+            ["Gandhinagar", "Gandhinagar, Gujarat"],
+            ["Vadodara", "Vadodara, Gujarat"],
+            ["Surat", "Surat, Gujarat"],
+            ["Anand", "Anand, Gujarat"],
+            // ---- All Gujarat districts (headquarter towns) ----
+            ["Modasa", "Aravalli District, Gujarat"],
+            ["Palanpur", "Banaskantha District, Gujarat"],
+            ["Bharuch", "Bharuch District, Gujarat"],
+            ["Ankleshwar", "Bharuch District, Gujarat"],
+            ["Botad", "Botad District, Gujarat"],
+            ["Chhota Udaipur", "Chhota Udaipur District, Gujarat"],
+            ["Dahod", "Dahod District, Gujarat"],
+            ["Ahwa", "The Dangs District, Gujarat"],
+            ["Saputara", "The Dangs District, Gujarat"],
+            ["Khambhalia", "Devbhumi Dwarka District, Gujarat"],
+            ["Nadiad", "Kheda District, Gujarat"],
+            ["Lunawada", "Mahisagar District, Gujarat"],
+            ["Mehsana", "Mahesana District, Gujarat"],
+            ["Rajpipla", "Narmada District, Gujarat"],
+            ["Statue of Unity (Kevadia)", "Narmada District, Gujarat"],
+            ["Navsari", "Navsari District, Gujarat"],
+            ["Godhra", "Panchmahal District, Gujarat"],
+            ["Pavagadh / Champaner", "Panchmahal District, Gujarat"],
+            ["Patan", "Patan District, Gujarat"],
+            ["Modhera Sun Temple", "Mahesana District, Gujarat"],
+            ["Himatnagar", "Sabarkantha District, Gujarat"],
+            ["Vyara", "Tapi District, Gujarat"],
+            ["Valsad", "Valsad District, Gujarat"],
+            ["Vapi", "Valsad District, Gujarat"],
+            ["Tharad", "Vav-Tharad District, Gujarat"],
+            ["Ambaji", "Banaskantha District, Gujarat"],
+            ["Mandvi", "Kutch District, Gujarat"],
+            ["Dholavira", "Kutch District, Gujarat"],
+            ["Mumbai", "Maharashtra"],
+            ["Pune", "Maharashtra"],
+            ["Udaipur", "Rajasthan"],
+            ["Jaipur", "Rajasthan"],
+            ["Mount Abu", "Rajasthan"]
+        ];
+
+        // Free live search for streets / localities / villages: Photon (OpenStreetMap data), no API key needed.
+        // Our own PLACES list is shown first (instant); Photon results are added below it.
+        function attachPlaceSuggest(input) {
+            if (!input) return;
+            const wrap = input.parentElement;
+            if (getComputedStyle(wrap).position === 'static') wrap.style.position = 'relative';
+            input.setAttribute('autocomplete', 'off');
+
+            const list = document.createElement('div');
+            list.className = 'place-list hidden';
+            wrap.appendChild(list);
+            let items = [], idx = -1, remote = [], timer = null, ctrl = null;
+            const cache = attachPlaceSuggest.cache || (attachPlaceSuggest.cache = new Map());
+
+            function close() { list.classList.add('hidden'); idx = -1; }
+            function choose(value) { input.value = value; close(); input.dispatchEvent(new Event('place-chosen')); }
+            function setActive(i) {
+                [...list.children].forEach((c, n) => c.classList.toggle('active', n === i));
+                idx = i;
+            }
+            function localMatches(q) {
+                const starts = s => s.toLowerCase().startsWith(q);
+                return PLACES.filter(p => p[0].toLowerCase().includes(q) || (q.length >= 3 && p[1].toLowerCase().includes(q)))
+                    .sort((a, b) => starts(a[0]) === starts(b[0]) ? 0 : (starts(a[0]) ? -1 : 1))
+                    .slice(0, 6)
+                    .map(p => [p[0], p[1], p[0]]);
+            }
+            function draw() {
+                const q = input.value.trim().toLowerCase();
+                if (!q) { close(); return; }
+                const local = localMatches(q);
+                const seen = new Set(local.map(p => p[0].toLowerCase()));
+                const extra = remote.filter(p => !seen.has(p[0].toLowerCase())).slice(0, Math.max(0, 9 - local.length));
+                items = local.concat(extra);
+                if (!items.length) { close(); return; }
+                list.innerHTML = '';
+                items.forEach(p => {
+                    const row = document.createElement('div');
+                    row.className = 'place-item';
+                    row.innerHTML = '<span class="pin">📍</span><div><div class="pname"></div><div class="psub"></div></div>';
+                    row.querySelector('.pname').textContent = p[0];
+                    row.querySelector('.psub').textContent = p[1];
+                    row.addEventListener('mousedown', e => { e.preventDefault(); choose(p[2]); });
+                    list.appendChild(row);
+                });
+                list.classList.remove('hidden');
+                idx = -1;
+            }
+            function lookup(q) {
+                if (ctrl) ctrl.abort();
+                if (q.length < 3) return;
+                if (cache.has(q)) { remote = cache.get(q); draw(); return; }
+                ctrl = new AbortController();
+                const url = 'https://photon.komoot.io/api/?q=' + encodeURIComponent(q) +
+                            '&limit=8&lang=en&lat=21.52&lon=70.46';   // results biased towards Junagadh
+                fetch(url, { signal: ctrl.signal })
+                    .then(r => r.ok ? r.json() : Promise.reject())
+                    .then(data => {
+                        const out = [], seenV = new Set();
+                        (data.features || []).forEach(f => {
+                            const p = f.properties || {};
+                            if (p.countrycode && p.countrycode !== 'IN') return;
+                            const name = p.name || p.street;
+                            if (!name) return;
+                            const area = [...new Set([p.locality, p.district, p.city, p.county].filter(Boolean))].filter(a => a !== name);
+                            const sub = [...area, p.state].filter(Boolean).join(', ');
+                            const value = name + (area[0] ? ', ' + area[0] : '');
+                            if (seenV.has(value)) return;
+                            seenV.add(value);
+                            out.push([name, sub, value]);
+                        });
+                        cache.set(q, out);
+                        if (input.value.trim().toLowerCase() === q) { remote = out; draw(); }
+                    })
+                    .catch(() => {});   // offline / blocked / aborted: our own list still works
+            }
+
+            input.addEventListener('input', () => {
+                remote = [];
+                draw();
+                clearTimeout(timer);
+                const q = input.value.trim().toLowerCase();
+                timer = setTimeout(() => lookup(q), 350);
+            });
+            input.addEventListener('focus', draw);
+            input.addEventListener('blur', () => setTimeout(close, 120));
+            input.addEventListener('keydown', e => {
+                if (list.classList.contains('hidden')) return;
+                if (e.key === 'ArrowDown') { e.preventDefault(); setActive(Math.min(idx + 1, items.length - 1)); }
+                else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(Math.max(idx - 1, 0)); }
+                else if (e.key === 'Enter' && idx >= 0) { e.preventDefault(); choose(items[idx][2]); }
+                else if (e.key === 'Escape') { close(); }
+            });
+        }
+
+        ['heroPickup', 'heroDrop', 'modalPickup'].forEach(id => attachPlaceSuggest(document.getElementById(id)));
+
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Toast Helper
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastText').textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 4000);
+        }
+
+        // Modal Controls
+        function openBookingModal(itemTitle) {
+            document.getElementById('modalSelectedItem').value = itemTitle;
+            document.getElementById('modalSubtitle').textContent = 'Selected: ' + itemTitle;
+            const modal = document.getElementById('bookingModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('bookingModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Direct WhatsApp Inquiry for Package Cards
+        function sendDirectWhatsApp(packageName) {
+            const msg = `Namaste Cabido Taxi & Tourism! 🙏\nI would like to inquire about the *${packageName}* package.\nPlease share itinerary details and best rates.`;
+            const url = `https://wa.me/${BUSINESS_WHATSAPP}?text=${encodeURIComponent(msg)}`;
+            showToast('Opening WhatsApp inquiry...');
+            window.open(url, '_blank');
+        }
+
+
+        // Swap Pickup <-> Drop (like Goibibo)
+        document.getElementById('heroSwap').addEventListener('click', function () {
+            const a = document.getElementById('heroPickup'), b = document.getElementById('heroDrop');
+            const t = a.value; a.value = b.value; b.value = t;
+            a.dispatchEvent(new Event('place-chosen')); b.dispatchEvent(new Event('place-chosen'));
+        });
+
+        // Hero Quick-Booking Form Submit
+        document.getElementById('heroBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const pickup = document.getElementById('heroPickup').value.trim();
+            const drop = document.getElementById('heroDrop').value.trim();
+            const date = document.getElementById('heroDate').value;
+            const time = document.getElementById('heroTime').value;
+            const vehicle = document.getElementById('heroVehicle').value;
+            const phone = document.getElementById('heroPhone').value.trim();
+
+            const msg = `*New Cab/Tour Inquiry - Cabido Taxi & Tourism*\n` +
+                        `• *Pickup:* ${pickup}\n` +
+                        `• *Drop/Destination:* ${drop}\n` +
+                        `• *Pickup Date:* ${date}\n` +
+                        `• *Pickup Time:* ${time}\n` +
+                        `• *Vehicle:* ${vehicle}\n` +
+                        `• *Customer Phone:* ${phone}`;
+
+            showToast('Redirecting to WhatsApp with your quote request...');
+            window.open(`https://wa.me/${BUSINESS_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
+        });
+
+        // Modal Form Submit
+        document.getElementById('modalBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const item = document.getElementById('modalSelectedItem').value;
+            const name = document.getElementById('modalName').value.trim();
+            const phone = document.getElementById('modalPhone').value.trim();
+            const date = document.getElementById('modalDate').value;
+            const pax = document.getElementById('modalPax').value;
+            const pickup = document.getElementById('modalPickup').value.trim() || 'Not specified';
+
+            const msg = `*New Booking Request - Cabido Taxi & Tourism*\n` +
+                        `• *Package/Vehicle:* ${item}\n` +
+                        `• *Name:* ${name}\n` +
+                        `• *Phone:* ${phone}\n` +
+                        `• *Date:* ${date}\n` +
+                        `• *Passengers:* ${pax}\n` +
+                        `• *Pickup:* ${pickup}`;
+
+            closeBookingModal();
+            showToast('Booking request ready! Opening WhatsApp...');
+            window.open(`https://wa.me/${BUSINESS_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
+        });
+
+        // Custom Inquiry Generator Helper
+        function buildCustomMessage() {
+            const name = document.getElementById('custName').value.trim() || 'Guest';
+            const phone = document.getElementById('custPhone').value.trim() || 'Not provided';
+            const service = document.getElementById('custService').value;
+            const vehicle = document.getElementById('custVehicle').value;
+            const date = document.getElementById('custDate').value;
+            const pax = document.getElementById('custPax').value;
+            const notes = document.getElementById('custNotes').value.trim() || 'None';
+
+            return `Namaste Cabido Taxi & Tourism! 🙏\n` +
+                   `*Trip Enquiry:*\n` +
+                   `• *Name:* ${name}\n` +
+                   `• *Phone:* ${phone}\n` +
+                   `• *Tour/Service:* ${service}\n` +
+                   `• *Preferred Vehicle:* ${vehicle}\n` +
+                   `• *Travel Date:* ${date}\n` +
+                   `• *Passengers:* ${pax}\n` +
+                   `• *Pickup / Requests:* ${notes}`;
+        }
+
+        document.getElementById('contactInquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const msg = buildCustomMessage();
+            showToast('Opening WhatsApp with your trip details...');
+            window.open(`https://wa.me/${BUSINESS_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
+        });
+
+        // Clipboard Copy Fallback using execCommand
+        function copyBookingText() {
+            const msg = buildCustomMessage();
+            const previewBox = document.getElementById('previewBox');
+            document.getElementById('generatedMessageText').textContent = msg;
+            previewBox.classList.remove('hidden');
+
+            const tempTextarea = document.createElement('textarea');
+            tempTextarea.value = msg;
+            document.body.appendChild(tempTextarea);
+            tempTextarea.select();
+            try {
+                document.execCommand('copy');
+                const badge = document.getElementById('copyBadge');
+                badge.classList.remove('hidden');
+                showToast('Booking inquiry copied to clipboard!');
+                setTimeout(() => badge.classList.add('hidden'), 3000);
+            } catch (err) {
+                showToast('Message generated in preview box below.');
+            }
+            document.body.removeChild(tempTextarea);
+        }
+    </script>
+    <!-- Floating Call & WhatsApp buttons -->
+    <div class="fixed bottom-5 left-4 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/919023556476?text=Hello%20Cabido%20Taxi%20%26%20Tourism%2C%20I%20want%20to%20book%20a%20cab" target="_blank" rel="noopener noreferrer" class="rounded-full bg-[#25D366] hover:brightness-95 text-white shadow-xl flex items-center justify-center transition active:scale-95" aria-label="WhatsApp us" style="width:70px;height:70px"><i class="fa-brands fa-whatsapp" style="font-size:42px" aria-hidden="true"></i></a>
+        <a href="tel:+919023556476" class="rounded-full bg-green-600 hover:bg-green-700 text-white shadow-xl flex items-center justify-center transition active:scale-95" aria-label="Call 90235 56476" style="width:70px;height:70px"><i class="fa-solid fa-phone" style="font-size:32px" aria-hidden="true"></i></a>
+    </div>
+    <script>if (window.lucide) { lucide.createIcons(); }</script>
 </body>
 </html>
